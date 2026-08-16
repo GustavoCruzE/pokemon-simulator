@@ -74,4 +74,5 @@ const MOVES_DATA = {
     }
 }
 
+
 module.exports = { getPokemonById, getMoveByName, getPokemonMoves, getBaseStatsTotal, POKEMON_DATA, MOVES_DATA };
